@@ -1,0 +1,7 @@
+{
+        email mail@example.com
+}
+vpn-sa.hpt.qzz.io {
+        reverse_proxy wg-easy:51821
+        tls internal
+}
